@@ -71,7 +71,7 @@ A Flask-based web application integrating flight data analysis, engineering calc
 
 ### Engineering & Other Projects
 
-**[Rotax 914 Thermodynamic Cycle Analysis](https://github.com/MateiRinciog/engineering-and-data-projects)**
+**[Rotax 914 Thermodynamic Cycle Analysis](https://github.com/MateiRinciog/engineering-and-data-projects/tree/main/aerospace-engineering-projects/rotax-914-thermodynamic-cycle-analysis)**
 
 An academic engineering project combining handwritten calculations, Microsoft Excel, and Python to analyze the thermodynamic cycle of the Rotax 914 aircraft engine, focusing on intake and compression processes with and without supercharging.
 
