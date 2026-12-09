@@ -15,9 +15,10 @@ My learning experience also introduced me to Microsoft Excel, Power BI, and fund
 - SQL (fundamentals)
 
 **Python Libraries**
-- NumPy, pandas, Matplotlib
+- NumPy, pandas, Matplotlib, seaborn
 - scikit-learn
 - pytest
+- Requests
 
 **Machine Learning**
 - Linear & Logistic Regression
